@@ -1,6 +1,9 @@
 # 📈 Analysis of Sales Performance and Profit Trends
 A Power BI report built to explore sales and profit by sales rep, shift, price and weekday.
 
+## 📸 Screenshots / Demo
+<img width="1600" height="900" alt="Analysis of Sales Performance and Profit Trends dashboard" src="https://github.com/user-attachments/assets/f9a8da94-929f-48fd-8d56-3a505993ad41" />
+
 ## 📝 Short Description / Purpose
 This dashboard analyzes 88 sales records from July–August 2022 to compare performance and spot profit trends. It is intended for sales managers, business owners and data analysts.
 
@@ -36,9 +39,6 @@ Compare sales and profit in one view.
 - Review Wednesday and Thursday sales to find ways to lift them
 - Day shift sells slightly more, while night shift has a higher summed per-unit profit (5.64K vs 5.35K)
 - Total profit (per-unit profit × quantity) is 542,125: Jacob 286,668, Ben 255,457
-
-## 📸 Screenshots / Demo
-<img width="1600" height="900" alt="Analysis of Sales Performance and Profit Trends dashboard" src="https://github.com/user-attachments/assets/f9a8da94-929f-48fd-8d56-3a505993ad41" />
 
 
 ## 🖥️ How to View
